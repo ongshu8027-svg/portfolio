@@ -7,7 +7,7 @@ const PROFILE = {
     "기능이 동작하는 것에서 끝내지 않고, 팀이 정한 기준대로 동작하는지 테스트와 실제 호출로 확인합니다.",
   email: "ongshu8027@gmail.com",
   github: "https://github.com/ongshu8027-svg",
-  notion: "", // 노션 포트폴리오 공개 링크를 넣으면 연락처에 버튼이 생깁니다.
+  notion: "https://nice-sale-e10.notion.site/df5097efeaa3839fad56019ca33638b2", // 노션 포트폴리오 공개 링크를 넣으면 연락처에 버튼이 생깁니다.
 };
 
 const SKILLS = [
