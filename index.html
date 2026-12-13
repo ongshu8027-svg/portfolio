@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>조서현 | Backend Developer</title>
+  <meta name="description" content="끝까지 확인하는 백엔드 개발자 조서현의 포트폴리오" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo">조서현</a>
+      <nav>
+        <a href="#projects">프로젝트</a>
+        <a href="#skills">기술</a>
+        <a href="#history">이력</a>
+        <a href="#contact">연락처</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow" id="role"></p>
+        <h1 id="headline"></h1>
+        <p class="lead" id="intro"></p>
+        <div class="hero-links">
+          <a class="btn primary" href="#projects">프로젝트 보기</a>
+          <a class="btn" id="github-link" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="wrap">
+        <h2>프로젝트</h2>
+        <p class="section-desc">팀 프로젝트에서 제가 맡은 부분을 중심으로 정리했습니다. 카드를 누르면 자세한 내용을 볼 수 있습니다.</p>
+        <div class="cards" id="project-cards"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="wrap">
+        <h2>기술</h2>
+        <p class="section-desc">숙련도 점수 대신, 프로젝트에서 실제로 해 본 것을 적었습니다.</p>
+        <div class="skills" id="skill-list"></div>
+      </div>
+    </section>
+
+    <section id="history" class="section">
+      <div class="wrap">
+        <h2>이력</h2>
+        <ul class="timeline" id="history-list"></ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="wrap">
+        <h2>연락처</h2>
+        <div class="contact" id="contact-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap">© 2026 조서현</div></footer>
+
+  <dialog id="detail">
+    <button class="close" aria-label="닫기">✕</button>
+    <div id="detail-body"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
