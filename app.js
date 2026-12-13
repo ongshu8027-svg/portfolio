@@ -26,7 +26,7 @@ PROJECTS.forEach((project) => {
       el("p", { class: "sub", text: project.subtitle }),
       el("p", { class: "meta", text: `${project.period} · ${project.team}` }),
       el("p", { class: "role", text: project.myRole }),
-      el("ul", { class: "tags" }, project.stack.slice(0, 6).map((s) => el("li", { text: s }))),
+      el("ul", { class: "tags" }, project.stack.map => el("li", { text: s }))),
     ]),
   ]);
   card.addEventListener("click", () => openDetail(project));
