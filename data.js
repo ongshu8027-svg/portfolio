@@ -28,6 +28,12 @@ const SKILLS = [
     { name: "JUnit5 · Mockito · MockMvc", note: "담당 기능 테스트 코드 97개 작성" },
     { name: "Git · GitHub · Jira", note: "기능별 브랜치와 PR, Jira로 이슈 관리와 통합 테스트 리드" },
   ]},
+  { group: "Data · AI (수업 실습)", items: [
+    { name: "Python · NumPy · Pandas", note: "기초 문법, 데이터 정제·결합·집계 실습" },
+    { name: "Scikit-learn", note: "분류·회귀 모델 학습과 평가 지표 실습" },
+    { name: "FastAPI", note: "기본 API 작성, Iris 분류 모델을 API로 서빙 실습" },
+    { name: "Elasticsearch", note: "인덱스·문서 생성과 매핑 설정 실습" },
+  ]},
 ];
 
 const PROJECTS = [
